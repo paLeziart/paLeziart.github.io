@@ -144,6 +144,12 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: Research Engineer - Whole-Body Control
+          company: UMA
+          company_url: https://uma.bot/
+          company_logo: ''
+          location: Paris, France
+          date_start: '2026-11-30'
         - title: Postdoctoral Fellow
           company: CNRS-AIST Joint Robotics Laboratory
           company_url: https://unit.aist.go.jp/jrl-22022/en/

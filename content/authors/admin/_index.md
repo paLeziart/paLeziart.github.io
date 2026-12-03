@@ -14,12 +14,12 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: PostDoc in Robotics
+role: Research Engineer - Whole-Body Control
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: Independent
-  #  url: https://unit.aist.go.jp/isri/isri-jrl/en/
+  - name: UMA
+    url: https://uma.bot/
 
 # Short bio (displayed in user profile at end of posts)
 bio: ''
